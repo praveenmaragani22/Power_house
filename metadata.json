@@ -1,0 +1,6 @@
+{
+  "name": "POWER HOUSE GYM",
+  "description": "Strength training, fat loss, personal coaching, and nutrition facility at KPHB, Kukatpally, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
